@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This has been superseded by [@aspizu/factory](https://github.com/aspizu/factory)**
+
+---
+
 # oxlint-plugin-aspizuism
 
 oxlint plugin to enforce my personal JS coding style.
